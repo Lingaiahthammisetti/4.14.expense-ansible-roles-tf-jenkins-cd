@@ -1,0 +1,6 @@
+login_user: root
+login_host: db-dev.lithesh.shop
+login_password: ExpenseApp1 #important: RDS will not accept '@' in password.
+DB_HOST: db-dev.lithesh.shop
+BACKEND_API_URL: backend.app-dev.lithesh.shop
+nexus_url: nexus.lithesh.shop:8081
